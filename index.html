@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Hassan | QA Engineer | Data Engineer | Healthcare & Fintech</title>
-    <meta name="description" content="Ahmed Hassan — Product Engineer (QA) on PolygonEHR at Polygon Data Labs. MSc Data Analytics. API testing, PostgreSQL analysis, FHIR R4 ePrescription testing, GDPR and data governance.">
+    <title>Ahmed Hassan | Data Analytics, BI &amp; Application Analysis</title>
+    <meta name="description" content="Ahmed Hassan — MSc Data Analytics, Product Engineer at Polygon Data Labs. Experience in SQL reporting, business intelligence, data quality, healthcare application analysis and B2B client support.">
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<a class="skip-link" href="#home">Skip to content</a>
 
 <!-- Navbar -->
 <nav class="navbar">
@@ -19,7 +17,7 @@
             <span class="brand-name">Ahmed Hassan</span>
             <span class="brand-tag">MSc Data Analytics</span>
         </div>
-        <ul class="nav-menu">
+        <ul class="nav-menu" id="primary-menu">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
@@ -29,7 +27,7 @@
             <li><a href="#certifications">Certs</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="menu-toggle" aria-label="Toggle navigation menu">
+        <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-controls="primary-menu" aria-expanded="false">
             <span></span>
             <span></span>
             <span></span>
@@ -41,15 +39,13 @@
 <section id="home" class="hero">
     <div class="hero-background"></div>
     <div class="hero-content">
-        <div class="hero-label">Currently Employed • Open to Opportunities</div>
+        <div class="hero-label"><span class="status-dot"></span> Open to data and analytics opportunities</div>
         <h1 class="hero-title">Ahmed Hassan</h1>
-        <p class="hero-tagline">QA Engineer • Data Engineer • Product Engineer</p>
+        <p class="hero-tagline">Data Analytics &amp; Business Intelligence<br>Application Analysis &amp; Data Quality</p>
         <p class="hero-description">
-            MSc Data Analytics graduate working as a Product Engineer at Polygon Data Labs on
-            <strong>PolygonEHR</strong>, a clinic management and electronic health records platform.
-            I test healthcare workflows end to end — API testing in Postman, live PostgreSQL analysis,
-            FHIR R4 ePrescription validation and post-migration verification — with 4+ years across
-            healthcare, fintech and SaaS.
+            MSc Data Analytics graduate and Product Engineer at Polygon Data Labs. I turn complex
+            operational data into reliable reporting, investigate data quality issues, and translate
+            business requirements into tested software solutions across healthcare, fintech and SaaS.
         </p>
         <div class="hero-cta">
             <a href="#projects" class="btn-primary">View Projects</a>
@@ -69,39 +65,49 @@
                 </svg>
                 LinkedIn
             </a>
-            <span class="hero-location">📍 Dublin, Ireland</span>
+            <span class="hero-location">Dublin, Ireland</span>
         </div>
     </div>
+    <aside class="hero-panel" aria-label="Professional focus">
+        <p class="panel-kicker">Professional focus</p>
+        <h2>Making data reliable and useful.</h2>
+        <div class="focus-list">
+            <div><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg></span><div><h3>Data management &amp; quality</h3><p>SQL validation, governance and data integrity</p></div></div>
+            <div><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 3v17h17M8 16v-5m5 5V7m5 9V4"/></svg></span><div><h3>Business intelligence</h3><p>Power BI, Tableau, SSRS and Excel reporting</p></div></div>
+            <div><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/></svg></span><div><h3>Application &amp; business analysis</h3><p>Requirements, API testing and incident resolution</p></div></div>
+        </div>
+        <div class="panel-tools"><span>SQL</span><span>Power BI</span><span>PostgreSQL</span><span>Excel</span></div>
+    </aside>
 </section>
 
 <!-- About Section -->
 <section id="about" class="about">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">01</span>
             <h2>About Me</h2>
         </div>
         <div class="about-content">
             <div class="about-text">
                 <p class="lead">
-                    MSc Data Analytics graduate with a Bachelor's in Electrical Engineering (Computing)
-                    and hands-on experience in quality assurance, data analysis and enterprise software
-                    across healthcare, fintech and SaaS.
+                    I combine business understanding, data analysis and application support to improve
+                    the quality of information that teams depend on.
                 </p>
                 <p>
-                    I'm currently a <strong>Product Engineer at Polygon Data Labs (MediConline)</strong>, working on
-                    <strong>PolygonEHR</strong>. I own test planning and execution across the Doctor and Clinic Admin
-                    portals: appointments, interactions, patient documents, prescriptions and Healthmail ePrescription.
-                    I verified the platform's Azure tenant migration from Australia to Ireland, wrote an architect-ready
-                    database analysis for the scheduling schema redesign, and have documented 28+ defects including
-                    critical security and data integrity issues.
+                    At <strong>Polygon Data Labs (MediConline)</strong>, I work on <strong>PolygonEHR</strong>,
+                    a clinic management and electronic health records platform. My work spans business
+                    requirements analysis, PostgreSQL investigations, technical documentation,
+                    API and functional testing, and code contributions. I collaborate with the product
+                    team and participate in meetings with HSE vendors.
                 </p>
                 <p>
-                    Before that I was a <strong>Technical Support Consultant</strong> at Joblogic (SaaS field service
-                    management) and an <strong>Application Engineer</strong> at Half Code (micro-finance platform).
-                    I combine <strong>technical depth</strong> (Postman, PostgreSQL, SQL Server, Python, C#/.NET) with
-                    a grounding in <strong>data protection and governance</strong> (GDPR, health data transfer,
-                    data quality frameworks).
+                    Previously, I supported enterprise SaaS customers at Joblogic and B2B
+                    microfinance clients at Half Code, with a focus on SQL and Excel reporting,
+                    dashboards, incident investigation and regulatory reporting.
+                </p>
+                <p>
+                    My career interests are <strong>data management, data quality, data governance,
+                    business intelligence and business analysis</strong>, particularly where accurate
+                    data supports operational and regulatory decisions.
                 </p>
             </div>
             <div class="about-highlights">
@@ -110,12 +116,12 @@
                     <div class="highlight-label">Years Experience</div>
                 </div>
                 <div class="highlight-card">
-                    <div class="highlight-number">200+</div>
-                    <div class="highlight-label">Test Cases Written on PolygonEHR</div>
+                    <div class="highlight-number">300+</div>
+                    <div class="highlight-label">Production SQL reports and BI dashboards</div>
                 </div>
                 <div class="highlight-card">
-                    <div class="highlight-number">28+</div>
-                    <div class="highlight-label">Defects Documented</div>
+                    <div class="highlight-number">95%+</div>
+                    <div class="highlight-label">SLA maintained in application support</div>
                 </div>
             </div>
         </div>
@@ -126,7 +132,6 @@
 <section id="experience" class="experience">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">02</span>
             <h2>Professional Experience</h2>
         </div>
 
@@ -138,25 +143,27 @@
                     <div class="company-header">
                         <div>
                             <h3>Polygon Data Labs (MediConline)</h3>
-                            <p class="role">Product Engineer | QA &amp; Data — PolygonEHR</p>
+                            <p class="role">Product Engineer | Business Analysis, Data &amp; QA — PolygonEHR</p>
                         </div>
-                        <span class="period current-job">Apr 2025 - Present</span>
+                        <span class="period current-job">Sep 2025 – Present</span>
                     </div>
                     <p class="company-description">
                         Product: PolygonEHR — clinic management and electronic health records platform (Doctor, Clinic Admin and patient workflows) • Ireland
                     </p>
+                    <h4 class="detail-heading">Key contributions &amp; achievements</h4>
                     <ul class="responsibilities">
-                        <li>Led post-migration smoke testing after the Azure tenant move from Australia (North Europe) to Ireland (West Europe) — 22 test cases across Doctor and Clinic Admin roles, confirmed API health, DB connection and region, and raised 4 migration defects including a critical appointment-booking freeze</li>
-                        <li>Wrote and executed full regression test plans covering every menu, plus re-verification of 22 previously known bugs</li>
-                        <li>Tested new Doctor Portal features — Prescription and Plan, Patients Today / Upcoming tabs, allergy information, Health Background and the redesigned Patient Documents viewer — and logged defects in pagination, document viewing and file upload</li>
-                        <li>Executed 44 test cases for FHIR R4 MedicationRequest / Healthmail ePrescription (39 pass), completed the field classification spec, and proved via Postman that the backend enforces send-time validation independently of the frontend</li>
-                        <li>Proved a slot-release defect in Appointments using live staging PostgreSQL queries: reschedule frees the time slot correctly, cancel does not</li>
-                        <li>Produced an architect-ready database analysis for the Scheduling Schema Enhancement (Calendly parity): decision log per column, phased Django migration plan, risk register and type discrepancies between spec and live DB</li>
-                        <li>Built Postman collections with scripted token handling, chained variables and assertions for Interactions, Appointments, Slot Availability, Document Upload and MedicationRequest APIs, including negative and authorisation tests</li>
-                        <li>Investigated production issues from video and API evidence — Patient Inquiry data flash, wrong MRN in edit mode, JWT exposed in a patient name field — and documented root-cause hypotheses for developers</li>
-                        <li>Delivered 14 QA artefacts (test trackers, test plans and screenshot-backed reports in Excel and Word) for the development team and architect</li>
+                        <li>Analysed business requirements for appointment scheduling, patient records, prescriptions and clinical workflows; translated them into specifications, test scenarios and actionable developer feedback.</li>
+                        <li>Collaborated with product and engineering teams and attended meetings with HSE vendors to discuss healthcare integration requirements and clarify workflow expectations.</li>
+                        <li>Used PostgreSQL queries to validate data integrity, investigate appointment slot availability, and support scheduling schema redesign decisions.</li>
+                        <li>Contributed to application code changes, documented validation requirements and supported feature testing and regression verification.</li>
+                        <li>Delivered a FHIR R4 MedicationRequest field classification specification and two-stage validation model for Healthmail ePrescription; executed 44 test cases and verified backend validation with Postman.</li>
+                        <li>Verified the Azure tenant migration from Australia to Ireland with 22 smoke tests across Doctor and Clinic Admin roles; identified four migration defects for remediation.</li>
+                        <li>Produced database gap analysis, a phased Django migration plan, a column-level decision log and a risk register for the scheduling schema enhancement.</li>
+                        <li>Built reusable Postman collections with scripted authentication and assertions; documented 28+ defects and delivered 14 QA artefacts for the development team and architect.</li>
                     </ul>
                     <div class="tech-tags">
+                        <span>Business Analysis</span>
+                        <span>Data Quality</span>
                         <span>PolygonEHR</span>
                         <span>Postman</span>
                         <span>REST APIs</span>
@@ -218,24 +225,34 @@
                     <div class="company-header">
                         <div>
                             <h3>Half Code - IT Digital Marketing Solutions</h3>
-                            <p class="role">Application Engineer | Fintech Testing</p>
+                            <p class="role">Application Analyst / Data Analyst</p>
                         </div>
                         <span class="period">Jul 2021 - Feb 2023</span>
                     </div>
                     <p class="company-description">
-                        Micro-finance application platform • Remote
+                        B2B contracts • Microfinance institutions • Remote
                     </p>
+                    <p class="experience-summary">
+                        Supported B2B microfinance clients through application analysis, SQL and Excel
+                        reporting, operational dashboards, data validation and regulatory reporting.
+                    </p>
+                    <h4 class="detail-heading">Key achievements</h4>
+                    <div class="achievement-grid">
+                        <div><strong>300+</strong><span>Production SQL reports and Power BI/Tableau dashboards built and maintained</span></div>
+                        <div><strong>95%+</strong><span>SLA maintained while resolving 100+ L2/L3 incidents monthly</span></div>
+                        <div><strong>40%</strong><span>Reduction in data-incident resolution time</span></div>
+                        <div><strong>30%</strong><span>Reduction in manual reporting effort</span></div>
+                    </div>
                     <ul class="responsibilities">
-                        <li>Conducted functional and database testing of loan approval workflows and financial transaction records</li>
-                        <li>Performed SQL-based validation to ensure data integrity across transaction lifecycle</li>
-                        <li>Tested payment processing, interest calculations, and compliance features</li>
-                        <li>Documented test results and collaborated with development team on bug resolution</li>
+                        <li>Built and maintained 300+ production SQL reports and Power BI/Tableau dashboards across utilisation, cost, invoicing and service performance.</li>
+                        <li>Maintained 95%+ SLA while resolving 100+ L2/L3 incidents per month; reduced data-incident resolution time by 40%.</li>
+                        <li>Delivered 20+ Power BI dashboards and 15+ SSRS reports, reducing manual reporting effort by 30% and report preparation time by 25%.</li>
+                        <li><strong>Regulatory reporting:</strong> prepared and submitted monthly borrower credit data to the State Bank of Pakistan's Electronic Credit Information Bureau (eCIB) using SQL and Excel for microfinance clients.</li>
+                        <li>Validated loan approval workflows, financial transactions, payment processing, interest calculations and data integrity; documented discrepancies and collaborated with developers on resolution.</li>
                     </ul>
                     <div class="tech-tags">
-                        <span>SQL Testing</span>
-                        <span>Financial Systems</span>
-                        <span>Functional Testing</span>
-                        <span>Payment Processing</span>
+                        <span>SQL</span><span>Excel</span><span>Power BI</span><span>Tableau</span><span>SSRS</span>
+                        <span>eCIB Regulatory Reporting</span><span>Data Quality</span><span>L2/L3 Support</span>
                     </div>
                 </div>
             </div>
@@ -247,19 +264,82 @@
 <section id="projects" class="projects">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">03</span>
             <h2>Featured Projects</h2>
         </div>
 
+        <div class="project-filters" role="group" aria-label="Filter projects" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+            <button type="button" data-filter="data" aria-pressed="false">Data &amp; BI</button>
+            <button type="button" data-filter="health" aria-pressed="false">Healthcare</button>
+            <button type="button" data-filter="cloud" aria-pressed="false">Cloud &amp; SaaS</button>
+        </div>
         <div class="projects-grid">
+            <!-- PolygonEHR: Healthmail -->
+            <article class="project-card featured" data-category="health data">
+                <div class="project-label">PolygonEHR • FHIR R4 • Business Analysis &amp; QA</div>
+                <h3>Healthmail ePrescription — MedicationRequest Validation</h3>
+                <p>
+                    Completed the MedicationRequest field classification specification and documented a
+                    two-stage validation model: permissive drafts and strict send-time rules. Added
+                    test cases for a frontend validation fix and used Postman to confirm that the backend
+                    blocks invalid prescriptions even when the UI is bypassed.
+                </p>
+                <p>
+                    Analysed clinical and integration requirements, wrote SQL queries to investigate data
+                    behaviour, produced technical documentation, contributed to code changes, and
+                    collaborated with the team through testing and meetings with HSE vendors.
+                </p>
+                <div class="project-outcomes">
+                    <div class="outcome-item"><strong>Execution:</strong> 44 test cases; 39 passed; screenshot-backed test report.</div>
+                    <div class="outcome-item"><strong>Impact:</strong> Clarified validation requirements and verified an independent backend safeguard, helping reduce the risk of invalid prescription data reaching downstream systems.</div>
+                </div>
+                <div class="project-tech">
+                    <span>FHIR R4</span><span>Healthmail</span><span>Postman</span><span>SQL</span><span>Business Analysis</span><span>Documentation</span>
+                </div>
+            </article>
+
+            <!-- Omniviq -->
+            <article class="project-card featured" data-category="cloud">
+                <div class="project-label">AWS • Multi-Tenant SaaS • Platform Support</div>
+                <h3>Omniviq — Multi-Tenant Cloud Contact Centre Platform Support</h3>
+                <p>
+                    Tested the cloud contact centre platform and supported clients on live issues, working
+                    with the team to reproduce problems, investigate causes and confirm fixes. Debugged
+                    connectivity, DNS and certificate issues across AWS environments, including VPC
+                    networking and containerised services, and monitored platform uptime.
+                </p>
+                <div class="project-outcomes">
+                    <div class="outcome-item"><strong>Impact:</strong> Supported faster diagnosis of live issues, reliable client communication and verification of fixes for multi-tenant services.</div>
+                </div>
+                <div class="project-tech">
+                    <span>AWS</span><span>VPC</span><span>DNS</span><span>TLS Certificates</span><span>Containers</span><span>Incident Management</span>
+                </div>
+            </article>
+
+            <!-- Microfinance reporting -->
+            <article class="project-card featured" data-category="data">
+                <div class="project-label">Microfinance • SQL • Regulatory Reporting</div>
+                <h3>Borrower Credit Reporting &amp; Data Quality — eCIB</h3>
+                <p>
+                    Prepared monthly borrower credit extracts using SQL and Excel for B2B microfinance clients,
+                    validated financial data and submitted reports to the State Bank of Pakistan's eCIB.
+                </p>
+                <div class="project-outcomes">
+                    <div class="outcome-item"><strong>Impact:</strong> Supported accurate, timely regulatory reporting and data quality checks for borrower records.</div>
+                </div>
+                <div class="project-tech">
+                    <span>SQL</span><span>Excel</span><span>eCIB</span><span>Data Validation</span><span>Regulatory Reporting</span>
+                </div>
+            </article>
+
             <!-- PolygonEHR 1: Migration -->
-            <div class="project-card featured">
+            <div class="project-card featured" data-category="health cloud">
                 <div class="project-label">PolygonEHR • Cloud Migration • QA</div>
                 <h3>Post-Migration Verification — Australia to Ireland Azure</h3>
                 <p>
                     Planned and ran the smoke test after PolygonEHR moved Azure tenants and from GitHub to
                     Azure DevOps. Confirmed the new West Europe backend through API health checks
-                    (DB connected, 191 patient accounts migrated, region verified) and tested core flows
+                    (database connectivity, migrated account records and region verified) and tested core flows
                     for Doctor and Clinic Admin roles.
                 </p>
                 <div class="project-outcomes">
@@ -279,35 +359,8 @@
                 </div>
             </div>
 
-            <!-- PolygonEHR 2: Healthmail -->
-            <div class="project-card featured">
-                <div class="project-label">PolygonEHR • FHIR R4 • QA</div>
-                <h3>Healthmail ePrescription — MedicationRequest Validation</h3>
-                <p>
-                    Completed the MedicationRequest field classification spec, documenting a two-stage
-                    validation model (permissive drafts, strict send-time rules). Added test cases for a
-                    frontend validation fix and used Postman to confirm the backend still blocks invalid
-                    prescriptions when the UI is bypassed.
-                </p>
-                <div class="project-outcomes">
-                    <div class="outcome-item">
-                        <strong>Execution:</strong> 44 test cases, 39 pass, final report with 20 screenshots
-                    </div>
-                    <div class="outcome-item">
-                        <strong>Finding:</strong> Validation defect documented with a fix recommendation
-                    </div>
-                </div>
-                <div class="project-tech">
-                    <span>FHIR R4</span>
-                    <span>Healthmail</span>
-                    <span>Postman</span>
-                    <span>Chrome DevTools</span>
-                    <span>Specification Writing</span>
-                </div>
-            </div>
-
             <!-- PolygonEHR 3: Scheduling schema -->
-            <div class="project-card featured">
+            <div class="project-card featured" data-category="health data">
                 <div class="project-label">PolygonEHR • Database Analysis</div>
                 <h3>Scheduling Schema Enhancement — DB Analysis for the Architect</h3>
                 <p>
@@ -332,7 +385,7 @@
             </div>
 
             <!-- PolygonEHR 4: Slot release -->
-            <div class="project-card featured">
+            <div class="project-card featured" data-category="health data">
                 <div class="project-label">PolygonEHR • QA • SQL</div>
                 <h3>Appointment Slot Release Testing</h3>
                 <p>
@@ -357,14 +410,13 @@
             </div>
 
             <!-- PolygonEHR 5: Interactions / security -->
-            <div class="project-card">
+            <div class="project-card" data-category="health">
                 <div class="project-label">PolygonEHR • API • Security</div>
-                <h3>Interactions API Collection &amp; Production Bug Investigation</h3>
+                <h3>Interactions API Collection &amp; Production Issue Analysis</h3>
                 <p>
                     Built a 9-request Postman collection with scripted tokens, chained IDs, count assertions and
                     negative tests (including date ranges over 3 months being rejected). Used it to investigate a
-                    production Patient Inquiry bug and to document a wrong-MRN edit defect and a JWT exposed in
-                    a patient name field.
+                    production Patient Inquiry bug and to document data-integrity and security-related defects for the engineering team.
                 </p>
                 <div class="project-tech">
                     <span>Postman</span>
@@ -375,7 +427,7 @@
             </div>
 
             <!-- Joblogic integrations -->
-            <div class="project-card">
+            <div class="project-card" data-category="cloud">
                 <div class="project-label">SaaS • Payments • QA</div>
                 <h3>Joblogic Third-Party Accounting Integrations</h3>
                 <p>
@@ -402,7 +454,7 @@
             </div>
 
             <!-- Data Pipeline -->
-            <div class="project-card">
+            <div class="project-card" data-category="data">
                 <div class="project-label">Data Engineering</div>
                 <h3>Enterprise Data Pipeline – MongoDB to Analytics</h3>
                 <p>
@@ -420,7 +472,7 @@
             </div>
 
             <!-- SQL Reporting -->
-            <div class="project-card">
+            <div class="project-card" data-category="data cloud">
                 <div class="project-label">Data Analytics • BI</div>
                 <h3>SQL Dashboards & Reporting Systems – Joblogic</h3>
                 <p>
@@ -438,7 +490,7 @@
             </div>
 
             <!-- AI/ML -->
-            <div class="project-card">
+            <div class="project-card" data-category="data">
                 <div class="project-label">AI/ML • Research</div>
                 <h3>Wildfire Prediction – MSc Dissertation</h3>
                 <p>
@@ -456,7 +508,7 @@
             </div>
 
             <!-- Data Warehouse -->
-            <div class="project-card">
+            <div class="project-card" data-category="data">
                 <div class="project-label">Data Engineering</div>
                 <h3>Data Warehouse – Twiga Foods</h3>
                 <p>
@@ -474,7 +526,7 @@
             </div>
 
             <!-- Power BI -->
-            <div class="project-card">
+            <div class="project-card" data-category="data">
                 <div class="project-label">Business Intelligence</div>
                 <h3>Power BI Dashboards – HR Analytics & Airport Operations</h3>
                 <p>
@@ -491,7 +543,7 @@
             </div>
 
             <!-- Mobile Enterprise -->
-            <div class="project-card">
+            <div class="project-card" data-category="cloud">
                 <div class="project-label">Enterprise • SDLC</div>
                 <h3>Enterprise Form Rollout – Mobile SDK Integration</h3>
                 <p>
@@ -515,11 +567,64 @@
 <section id="skills" class="skills">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">04</span>
             <h2>Technical Skills</h2>
         </div>
 
         <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Business Intelligence & Analytics</h3>
+                <div class="skill-items">
+                    <span class="skill-item">Power BI</span>
+                    <span class="skill-item">Tableau</span>
+                    <span class="skill-item">DAX</span>
+                    <span class="skill-item">Dashboard Design</span>
+                    <span class="skill-item">KPI Development</span>
+                    <span class="skill-item">Reporting &amp; Analytics</span>
+                    <span class="skill-item">Microsoft Excel</span>
+                    <span class="skill-item">SSRS</span>
+                    <span class="skill-item">Regulatory Reporting (eCIB)</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Data Protection & Governance</h3>
+                <div class="skill-items">
+                    <span class="skill-item">GDPR</span>
+                    <span class="skill-item">Health Data Protection</span>
+                    <span class="skill-item">Data Transfer Compliance</span>
+                    <span class="skill-item">Data Quality Frameworks</span>
+                    <span class="skill-item">Data Governance</span>
+                    <span class="skill-item">Audit Trails</span>
+                    <span class="skill-item">Data Integrity Testing</span>
+                    <span class="skill-item">Data Management</span>
+                    <span class="skill-item">Data Validation</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Database & SQL Expertise</h3>
+                <div class="skill-items">
+                    <span class="skill-item">PostgreSQL</span>
+                    <span class="skill-item">MS SQL Server</span>
+                    <span class="skill-item">SQL Query Optimization</span>
+                    <span class="skill-item">Schema Gap Analysis</span>
+                    <span class="skill-item">Stored Procedures</span>
+                    <span class="skill-item">Triggers & Views</span>
+                    <span class="skill-item">Indexes & CTEs</span>
+                    <span class="skill-item">MySQL</span>
+                    <span class="skill-item">MongoDB</span>
+                    <span class="skill-item">Azure SQL</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Business &amp; Application Analysis</h3>
+                <div class="skill-items">
+                    <span class="skill-item">Requirements Analysis</span>
+                    <span class="skill-item">Functional Specifications</span>
+                    <span class="skill-item">Stakeholder Collaboration</span>
+                    <span class="skill-item">Technical Documentation</span>
+                    <span class="skill-item">L2/L3 Application Support</span>
+                    <span class="skill-item">SLA Management</span>
+                </div>
+            </div>
             <div class="skill-category">
                 <h3>Quality Assurance & Testing</h3>
                 <div class="skill-items">
@@ -536,21 +641,7 @@
                 </div>
             </div>
 
-            <div class="skill-category">
-                <h3>Database & SQL Expertise</h3>
-                <div class="skill-items">
-                    <span class="skill-item">PostgreSQL</span>
-                    <span class="skill-item">MS SQL Server</span>
-                    <span class="skill-item">SQL Query Optimization</span>
-                    <span class="skill-item">Schema Gap Analysis</span>
-                    <span class="skill-item">Stored Procedures</span>
-                    <span class="skill-item">Triggers & Views</span>
-                    <span class="skill-item">Indexes & CTEs</span>
-                    <span class="skill-item">MySQL</span>
-                    <span class="skill-item">MongoDB</span>
-                    <span class="skill-item">Azure SQL</span>
-                </div>
-            </div>
+
 
             <div class="skill-category">
                 <h3>Healthcare Technology</h3>
@@ -565,18 +656,7 @@
                 </div>
             </div>
 
-            <div class="skill-category">
-                <h3>Data Protection & Governance</h3>
-                <div class="skill-items">
-                    <span class="skill-item">GDPR</span>
-                    <span class="skill-item">Health Data Protection</span>
-                    <span class="skill-item">Data Transfer Compliance</span>
-                    <span class="skill-item">Data Quality Frameworks</span>
-                    <span class="skill-item">Data Governance</span>
-                    <span class="skill-item">Audit Trails</span>
-                    <span class="skill-item">Data Integrity Testing</span>
-                </div>
-            </div>
+
 
             <div class="skill-category">
                 <h3>Cloud & DevOps</h3>
@@ -588,6 +668,8 @@
                     <span class="skill-item">AWS (RDS, EC2, CloudWatch)</span>
                     <span class="skill-item">Git / GitHub</span>
                     <span class="skill-item">Log Analysis</span>
+                    <span class="skill-item">AWS VPC &amp; DNS</span>
+                    <span class="skill-item">Certificate &amp; Container Troubleshooting</span>
                 </div>
             </div>
 
@@ -617,17 +699,7 @@
                 </div>
             </div>
 
-            <div class="skill-category">
-                <h3>Business Intelligence & Analytics</h3>
-                <div class="skill-items">
-                    <span class="skill-item">Power BI</span>
-                    <span class="skill-item">Tableau</span>
-                    <span class="skill-item">DAX</span>
-                    <span class="skill-item">Dashboard Design</span>
-                    <span class="skill-item">KPI Development</span>
-                    <span class="skill-item">Reporting & Analytics</span>
-                </div>
-            </div>
+
 
             <div class="skill-category">
                 <h3>Data Engineering & ETL</h3>
@@ -660,7 +732,6 @@
 <section id="education" class="education">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">05</span>
             <h2>Education</h2>
         </div>
 
@@ -720,7 +791,6 @@
 <section id="certifications" class="certifications">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">06</span>
             <h2>Certifications</h2>
         </div>
 
@@ -859,21 +929,19 @@
 <section id="contact" class="contact">
     <div class="container">
         <div class="section-header">
-            <span class="section-number">07</span>
             <h2>Get In Touch</h2>
         </div>
 
         <div class="contact-content">
             <div class="contact-text">
                 <p class="contact-lead">
-                    I'm open to roles as a <strong>QA Engineer</strong>, <strong>Data Analyst / Data Engineer</strong>,
-                    <strong>Data Governance Analyst</strong> or <strong>Technical Support Engineer</strong> in
-                    healthcare, banking, payments or SaaS.
+                    I'm interested in <strong>data management, data quality, business intelligence,
+                    data analytics and business analysis</strong> opportunities across Ireland and beyond.
                 </p>
                 <p>
-                    I bring hands-on experience testing a live EHR platform, analysing production databases
-                    and documenting defects clearly enough for developers and architects to act on — backed by
-                    training in GDPR, health data protection and data quality.
+                    I bring a combination of SQL reporting, data validation, healthcare interoperability,
+                    B2B application support and practical data governance knowledge. Let's connect if your
+                    team needs reliable information, better reporting or well-tested business systems.
                 </p>
             </div>
 
@@ -922,13 +990,15 @@
             <div class="contact-roles">
                 <h3>Open to Roles:</h3>
                 <div class="role-tags">
-                    <span>QA Engineer</span>
                     <span>Data Analyst</span>
-                    <span>Data Engineer</span>
+                    <span>BI Analyst</span>
+                    <span>Data Quality Analyst</span>
+                    <span>Data Management Analyst</span>
                     <span>Data Governance Analyst</span>
-                    <span>Technical Support Engineer</span>
                     <span>Business Analyst</span>
-                    <span>Product Manager</span>
+                    <span>Application Analyst</span>
+                    <span>Data Engineer</span>
+                    <span>QA Engineer</span>
                 </div>
             </div>
         </div>
